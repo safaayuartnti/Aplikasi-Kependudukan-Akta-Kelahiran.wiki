@@ -1,0 +1,3 @@
+Aplikasi ini merupakan program desktop berbasis Python yang dirancang untuk mengelola data akta kelahiran secara efisien dengan antarmuka grafis yang interaktif. Aplikasi ini dibangun menggunakan pustaka Tkinter dan ttkbootstrap untuk menciptakan tampilan modern, responsif, dan mudah digunakan.
+
+[Lihat Dokumentasi Struktur Program GUI] (https://github.com/user-attachments/files/20430912/coding_struktur_program_GUI.pdf)
